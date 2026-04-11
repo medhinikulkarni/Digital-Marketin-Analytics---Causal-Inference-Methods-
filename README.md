@@ -1,2 +1,2 @@
-# Digital-Marketin-Analytics---Causal-Inference-Methods-
-This is an extensive repository of the coursework I took during my Masters of Science - Business Analytics. The course is called BUS AN 515 : Digital Marketing Analytics. It consists of several methods applied in case studies revolving around topics such as Experimentation, Causal Inference, AB Test Lift calculations and comparisons, Double ML, etc
+# Digital-Marketin-Analytics
+This is an extensive repository of the coursework I took during my Masters of Science - Business Analytics. The course is called BUS AN 515 : Digital Marketing Analytics. It consists of several methods applied in case studies revolving around topics such as Experimentation, Causal Inference, AB Test Lift calculations and comparisons, Marketing Attribution and Decision-Making, Double ML, etc. 
